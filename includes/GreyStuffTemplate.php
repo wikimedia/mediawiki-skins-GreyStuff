@@ -13,6 +13,7 @@
 
 use MediaWiki\Html\Html;
 use MediaWiki\Linker\Linker;
+use MediaWiki\Parser\Sanitizer;
 use MediaWiki\ResourceLoader\SkinModule;
 
 /**
